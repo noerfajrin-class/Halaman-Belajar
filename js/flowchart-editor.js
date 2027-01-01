@@ -1078,7 +1078,7 @@ function hitungBoundingBox() {
 
 function simpanDraftJSON() {
   const payload = JSON.stringify({
-    app: "APG-Edu-Web Live Flow Chart",
+    app: "Halaman Belajar Live Flow Chart",
     version: 1,
     savedAt: new Date().toISOString(),
     ...cloneData()
@@ -1360,7 +1360,7 @@ async function generateAndDownloadPDF(event) {
     // Footer
     doc.setFontSize(8);
     doc.setTextColor(100, 116, 139);
-    doc.text("Dibuat melalui Live Flow Chart • Halaman Belajar (APG-Edu-Web)", margin, pageH - 8);
+    doc.text("Dibuat melalui Live Flow Chart • Halaman Belajar", margin, pageH - 8);
     doc.text(`${nama} (${nim}) • ${kelas}`, pageW - margin, pageH - 8, { align: "right" });
 
     doc.save(buatNamaFilePDF(nama, nim, kelas));

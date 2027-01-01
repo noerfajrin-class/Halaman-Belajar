@@ -1,11 +1,11 @@
-# APG-Edu-Web
+# Halaman Belajar
 
 Media belajar interaktif untuk mata kuliah **Logika & Pemrograman Komputer (Bahasa C)** menggunakan HTML, CSS, Bootstrap 5, dan JavaScript statis (tanpa build step).
 
 ## Struktur Proyek
 
 ```text
-APG-Edu-Web/
+Halaman-Belajar/
 ├── index.html                  # Dashboard utama (Bab 1–12)
 ├── materi.html                 # Template dinamis materi (?id=...)
 ├── flowchart.html              # Live Flow Chart editor + export PDF (Nama, NIM, Kelas)
